@@ -1,9 +1,7 @@
 name: flutter_smart_image
 description: "A production-ready, high-performance Flutter image package with LRU memory & disk caching, request deduplication, retry policies, smooth transitions, and optimization."
 version: 1.0.0
-homepage: https://github.com/flutter-smart-image/flutter_smart_image
-repository: https://github.com/flutter-smart-image/flutter_smart_image
-issue_tracker: https://github.com/flutter-smart-image/flutter_smart_image/issues
+repository: https://github.com/g2god/flutter_smart_image
 
 environment:
   sdk: ^3.12.2
